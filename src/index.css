@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --color-danger: #eb5757;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --bg-elevated: #ffffff;
+    --bg-muted: #f7f6f3;
+    --bg-soft: #f1f1ef;
+    --border: rgba(55, 53, 47, 0.09);
+    --border-strong: rgba(55, 53, 47, 0.16);
+    --text: #37352f;
+    --text-strong: #1a1917;
+    --text-muted: #787774;
+    --accent: #2383e2;
+    --accent-hover: #1a73d0;
+    --accent-soft: #e7f3ff;
+    --accent-on: #ffffff;
+    --shadow-color: rgba(15, 15, 15, 0.08);
+    --preview-frame: #f7f6f3;
+    --preview-ui: #ffffff;
+    --preview-sidebar: #fbfbfa;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --bg: #191919;
+    --bg-elevated: #202020;
+    --bg-muted: #2a2a2a;
+    --bg-soft: #252525;
+    --border: rgba(255, 255, 255, 0.09);
+    --border-strong: rgba(255, 255, 255, 0.14);
+    --text: #ffffffcf;
+    --text-strong: #ffffff;
+    --text-muted: #ffffff80;
+    --accent: #529cca;
+    --accent-hover: #67abdb;
+    --accent-soft: rgba(82, 156, 202, 0.18);
+    --accent-on: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.35);
+    --preview-frame: #141414;
+    --preview-ui: #202020;
+    --preview-sidebar: #1b1b1b;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--font-sans);
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--text-strong);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.4rem;
+    background: var(--accent);
+    color: var(--accent-on);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    padding: 0.7rem 1.15rem;
+    transition: background 0.15s ease;
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-hover);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.4rem;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    padding: 0.7rem 1.15rem;
+    transition: filter 0.15s ease;
+  }
+
+  .btn-secondary:hover {
+    filter: brightness(0.97);
+  }
+
+  .dark .btn-secondary:hover {
+    filter: brightness(1.15);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

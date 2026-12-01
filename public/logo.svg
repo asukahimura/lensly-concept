@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-width="7"/>
+  <!-- viewfinder corners -->
+  <path d="M32 44 V34 H42" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 44 V34 H78" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 76 V86 H42" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 76 V86 H78" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- lens rings -->
+  <circle cx="60" cy="60" r="26" stroke="currentColor" stroke-width="8"/>
+  <circle cx="60" cy="60" r="16" fill="currentColor"/>
+  <circle cx="68" cy="52" r="3.5" fill="#fff"/>
+</svg>
